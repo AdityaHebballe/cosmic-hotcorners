@@ -19,7 +19,7 @@ zbus = { version = "5.15", default-features = false, features = ["tokio"] }
 
 [dependencies.libcosmic]
 git = "https://github.com/pop-os/libcosmic.git"
-rev = "95236a944bfd51c63a2fc65fe50a592c47168d40"
+rev = "be7937d5c2495d002311709d0e68c3f8f845265a"
 default-features = false
 features = ["tokio", "wayland", "multi-window", "winit"]
 
